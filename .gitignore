@@ -1,0 +1,10 @@
+.DS_Store
+build/
+.build/
+*.apk
+*.xapk
+*.log
+*-HID-log.json
+*.wav
+*.m4a
+__pycache__/
